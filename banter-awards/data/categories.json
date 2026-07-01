@@ -1,0 +1,8 @@
+[
+  { "id": "pint-drinker", "question": "Best pint drinker?", "emoji": "🍺" },
+  { "id": "one-night-stand", "question": "Most likely to have a one night stand?", "emoji": "😘" },
+  { "id": "whitey", "question": "Most likely to whitey?", "emoji": "🤢" },
+  { "id": "ae", "question": "Most likely to end up in A&E?", "emoji": "🏥" },
+  { "id": "sleep-first", "question": "Most likely to fall asleep first?", "emoji": "😴" },
+  { "id": "hangover-apology", "question": "Worst hangover / most likely to text the group chat apologising?", "emoji": "💀" }
+]

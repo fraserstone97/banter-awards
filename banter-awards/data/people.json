@@ -1,0 +1,7 @@
+[
+  { "id": "fraser-s", "name": "Fraser S", "image": "/images/fraser-s.jpg" },
+  { "id": "fraser-a", "name": "Fraser A", "image": "/images/fraser-a.jpg" },
+  { "id": "felix", "name": "Felix", "image": "/images/felix.jpg" },
+  { "id": "george", "name": "George", "image": "/images/george.jpg" },
+  { "id": "sam", "name": "Sam", "image": "/images/sam.jpg" }
+]

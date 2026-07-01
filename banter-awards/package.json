@@ -1,0 +1,15 @@
+{
+  "name": "banter-awards",
+  "version": "1.0.0",
+  "description": "Vote on who's who among the lads",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
